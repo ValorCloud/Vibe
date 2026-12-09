@@ -4,7 +4,7 @@
 
 # Lyricist Pro
 
-[![Tests](https://github.com/EmmanuelKerhoz/Vibe/actions/workflows/test.yml/badge.svg)](https://github.com/EmmanuelKerhoz/Vibe/actions/workflows/test.yml)
+[![Tests](https://github.com/ValorCloud/Lyricist/actions/workflows/test.yml/badge.svg)](https://github.com/ValorCloud/Lyricist/actions/workflows/test.yml)
 
 **Lyricist Pro** est un assistant de composition de chansons alimenté par l'IA, conçu pour les auteurs-compositeurs et les poètes. Il combine un éditeur de paroles professionnel, une analyse phonologique avancée, une génération musicale IA et un lecteur audio intégré.
 
@@ -158,7 +158,7 @@ npm test
 
 ## Documentation GitHub Pages & Microsoft Clarity
 
-La documentation (`docs/`) est publiée automatiquement sur GitHub Pages sous `/Vibe/docs/` par le workflow `.github/workflows/deploy-pages.yml` (générateur : `scripts/build-docs.mjs`, exécutable localement via `npm run build:docs`).
+La documentation (`docs/`) est publiée automatiquement sur GitHub Pages sous `/Lyricist/docs/` par le workflow `.github/workflows/deploy-pages.yml` (générateur : `scripts/build-docs.mjs`, exécutable localement via `npm run build:docs`).
 
 **Microsoft Clarity** est facultatif dans l'application et la documentation. Le contrôle « Confidentialité / Privacy » permet d'accepter, de refuser ou de retirer son accord. Aucun SDK n'est chargé avant l'accord ; les signaux GPC/DNT sont respectés. Le contenu de l'application est masqué et seuls des événements génériques sont émis. Les URL d'authentification ou contenant des paramètres non autorisés excluent la mesure.
 
