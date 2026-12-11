@@ -13,7 +13,7 @@ describe('AboutModal', () => {
     );
 
     const expectedHrefs = [
-      'https://github.com/EmmanuelKerhoz/Vibe',
+      'https://github.com/ValorCloud/Lyricist',
       'https://github.com/sponsors/EmmanuelKerhoz',
       'https://www.youtube.com/@voxnova42',
       'https://open.spotify.com/artist/6VfhDlWsBW0qk0a8x7UbOM',

@@ -8,7 +8,7 @@ import { fileURLToPath } from 'url';
 
 const pkg = JSON.parse(readFileSync('./package.json', 'utf-8')) as { version: string };
 
-// Use VITE_BASE env var for GitHub Pages (/Vibe/), default to / for Vercel
+// Use VITE_BASE env var for GitHub Pages (/<repo-name>/, e.g. /Lyricist/), default to / for Vercel
 const base = process.env.VITE_BASE ?? '/';
 
 /**

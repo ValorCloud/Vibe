@@ -227,7 +227,7 @@ export function AboutModal({ isOpen, onClose, isSplashScreen = false }: Props) {
             <div className="pt-2 space-y-3">
               <div className="flex gap-2">
                 <a
-                  href="https://github.com/EmmanuelKerhoz/Vibe"
+                  href="https://github.com/ValorCloud/Lyricist"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={about.github ?? 'GitHub'}
